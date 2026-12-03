@@ -8,8 +8,8 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 
 | Day | Status | Notes |
 | --- | --- | --- |
-| 01 | Notes added | [TryHackMe Basics and Windows User Management](days/day-01.md) |
-| 02 | Notes added | [Password Security](days/day-02.md) |
+| 01 | Complete | [TryHackMe Basics and Windows User Management](days/day-01.md) |
+| 02 | Complete | [Password Security](days/day-02.md) |
 | 03 | Not logged | — |
 | 04 | Not logged | — |
 | 05 | Not logged | — |

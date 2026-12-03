@@ -4,12 +4,12 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 
 ## Progress
 
-`Not logged` means I haven’t recorded any progress here. I mark a day as `Complete` once TryHackMe shows it as finished.
+`Not logged` means I haven’t added a note yet. `Notes added` means a journal entry is available. I mark a day as `Complete` once TryHackMe shows it as finished.
 
 | Day | Status | Notes |
 | --- | --- | --- |
-| 01 | Not logged | — |
-| 02 | Not logged | — |
+| 01 | Notes added | [TryHackMe Basics and Windows User Management](days/day-01.md) |
+| 02 | Notes added | [Password Security](days/day-02.md) |
 | 03 | Not logged | — |
 | 04 | Not logged | — |
 | 05 | Not logged | — |

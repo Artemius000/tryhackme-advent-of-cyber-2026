@@ -10,7 +10,7 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 | --- | --- | --- |
 | 01 | Complete | [TryHackMe Basics and Windows User Management](days/day-01.md) |
 | 02 | Complete | [Password Security](days/day-02.md) |
-| 03 | Not logged | — |
+| 03 | Notes added | [Phishing Awareness](days/day-03.md) |
 | 04 | Not logged | — |
 | 05 | Not logged | — |
 | 06 | Not logged | — |

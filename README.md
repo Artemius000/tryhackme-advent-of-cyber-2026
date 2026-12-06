@@ -38,3 +38,7 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 1. Copy the [daily note template](days/template.md) to `days/day-NN.md`, for example `days/day-01.md`.
 2. Write a few lines about your approach, what you learned, and your take on the challenge.
 3. Link the note in the table and update the status. Keep flags, challenge answers, and spoilers out of public notes.
+
+## Additional TryHackMe practice
+
+- [Web Penetration Testing](practice/web-penetration-testing.md)

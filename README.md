@@ -42,3 +42,4 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 ## Additional TryHackMe practice
 
 - [Web Penetration Testing](practice/web-penetration-testing.md)
+- [Guided Pentest: Infrastructure](practice/guided-pentest-infrastructure.md)

@@ -14,7 +14,7 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 | 04 | Complete | [Linux Command-Line Basics](days/day-04.md) |
 | 05 | Complete | [Introduction to OSINT](days/day-05.md) |
 | 06 | Complete | [hLLM Alone](days/day-06.md) |
-| 07 | Not logged | — |
+| 07 | Complete | [Web Fundamentals](days/day-07.md) |
 | 08 | Not logged | — |
 | 09 | Not logged | — |
 | 10 | Not logged | — |

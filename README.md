@@ -16,16 +16,16 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 | 06 | Complete | [hLLM Alone](days/day-06.md) |
 | 07 | Complete | [Web Fundamentals](days/day-07.md) |
 | 08 | Complete | [Web Directory Enumeration](days/day-08.md) |
-| 09 | Not logged | — |
-| 10 | Not logged | — |
-| 11 | Not logged | — |
-| 12 | Not logged | — |
-| 13 | Not logged | — |
-| 14 | Not logged | — |
-| 15 | Not logged | — |
-| 16 | Not logged | — |
-| 17 | Not logged | — |
-| 18 | Not logged | — |
+| 09 | Complete | [Insecure Direct Object References](days/day-09.md) |
+| 10 | Complete | [SQL Injection](days/day-10.md) |
+| 11 | Complete | [Prompt Injection](days/day-11.md) |
+| 12 | Complete | [Race Conditions](days/day-12.md) |
+| 13 | Complete | [SOC Fundamentals](days/day-13.md) |
+| 14 | Complete | [Malware Awareness](days/day-14.md) |
+| 15 | Complete | [Network Traffic Analysis](days/day-15.md) |
+| 16 | Complete | [SSH and Log Analysis](days/day-16.md) |
+| 17 | Complete | [Digital Forensics and File Recovery](days/day-17.md) |
+| 18 | Complete | [Windows Event Analysis and Living Off the Land](days/day-18.md) |
 | 19 | Not logged | — |
 | 20 | Not logged | — |
 | 21 | Not logged | — |

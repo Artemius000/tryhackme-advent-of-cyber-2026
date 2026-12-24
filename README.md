@@ -26,11 +26,11 @@ My personal learning journal for TryHackMe’s Advent of Cyber 2026. I use it to
 | 16 | Complete | [SSH and Log Analysis](days/day-16.md) |
 | 17 | Complete | [Digital Forensics and File Recovery](days/day-17.md) |
 | 18 | Complete | [Windows Event Analysis and Living Off the Land](days/day-18.md) |
-| 19 | Not logged | — |
-| 20 | Not logged | — |
-| 21 | Not logged | — |
-| 22 | Not logged | — |
-| 23 | Not logged | — |
+| 19 | Complete | [Penetration Testing Fundamentals](days/day-19.md) |
+| 20 | Complete | [Network Enumeration with Nmap](days/day-20.md) |
+| 21 | Complete | [Linux Privilege Escalation](days/day-21.md) |
+| 22 | Complete | [Indirect Prompt Injection](days/day-22.md) |
+| 23 | Complete | [Cloud Security Fundamentals](days/day-23.md) |
 | 24 | Not logged | — |
 
 ## Add a daily note
